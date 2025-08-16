@@ -140,6 +140,7 @@ celerybeat.pid
 .venv
 env/
 venv/
+yooenv/
 ENV/
 env.bak/
 venv.bak/
